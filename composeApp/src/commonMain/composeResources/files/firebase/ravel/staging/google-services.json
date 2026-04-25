@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "1003013260506",
+    "project_id": "prismatic-interactive-staging",
+    "storage_bucket": "prismatic-interactive-staging.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1003013260506:android:45392f2ac8ee440b1f51e3",
+        "android_client_info": {
+          "package_name": "com.lightweave.interactive"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1003013260506-knqbsbrpc5atloo8d6hgqo4k78op9kna.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lightweave.interactive",
+            "certificate_hash": "b9cef11f86cab0a8e86f810b16866958e0f21e75"
+          }
+        },
+        {
+          "client_id": "1003013260506-h0974b9o6hmtin8rhuj80vqskrc6pb48.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfgYNG9YJ6pS6iAJw6obsPCIpXrS2d7A4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1003013260506-h0974b9o6hmtin8rhuj80vqskrc6pb48.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1003013260506-4dtaferh384g2ellecf3qpv2udarvdmr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.lightweave.interactive"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1003013260506:android:ee276123768210a01f51e3",
+        "android_client_info": {
+          "package_name": "com.lightweave.ravel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1003013260506-j296n6rjlkcdqglv9e70n73ptrn5sr4p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lightweave.ravel",
+            "certificate_hash": "cd337f756bb39aaad2f2435673eeead47c0807a1"
+          }
+        },
+        {
+          "client_id": "1003013260506-h0974b9o6hmtin8rhuj80vqskrc6pb48.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfgYNG9YJ6pS6iAJw6obsPCIpXrS2d7A4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1003013260506-h0974b9o6hmtin8rhuj80vqskrc6pb48.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1003013260506-4dtaferh384g2ellecf3qpv2udarvdmr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.lightweave.interactive"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

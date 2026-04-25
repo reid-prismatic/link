@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>779617248738-pv5pq7dtlskjst6a6pmq5tj5o9bds6e0.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.779617248738-pv5pq7dtlskjst6a6pmq5tj5o9bds6e0</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>779617248738-0l7o8dg1imj15hggasv001sgsdu6vd0i.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCnPiqELP_Ng22UA8jimf0ZuqI54FY4Iuw</string>
+	<key>GCM_SENDER_ID</key>
+	<string>779617248738</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.lightweave.ravel</string>
+	<key>PROJECT_ID</key>
+	<string>prismatic-ravel</string>
+	<key>STORAGE_BUCKET</key>
+	<string>prismatic-ravel.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:779617248738:ios:18eb930b01e6016aeac5bb</string>
+</dict>
+</plist>

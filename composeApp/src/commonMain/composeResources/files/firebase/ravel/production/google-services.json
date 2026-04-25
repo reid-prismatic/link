@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "779617248738",
+    "project_id": "prismatic-ravel",
+    "storage_bucket": "prismatic-ravel.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:779617248738:android:f025d6823c0513ffeac5bb",
+        "android_client_info": {
+          "package_name": "com.lightweave.ravel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "779617248738-0l7o8dg1imj15hggasv001sgsdu6vd0i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lightweave.ravel",
+            "certificate_hash": "1efcfcd9734b4922b709f60ddccad98976357c46"
+          }
+        },
+        {
+          "client_id": "779617248738-h7i7coehd25tctnmcef0hrun9ikt9mjn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRmg7EDrNIkA9D3CNQFjLUMZsRmz8bKpE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "779617248738-h7i7coehd25tctnmcef0hrun9ikt9mjn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
