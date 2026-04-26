@@ -22,6 +22,8 @@ kotlin {
         }
     }
 
+    jvm()
+
     sourceSets {
         commonMain.dependencies {}
         commonTest.dependencies {
