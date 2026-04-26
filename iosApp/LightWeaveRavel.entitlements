@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+    Reference entitlements for the LightWeave Ravel iOS target.
+
+    Copy this file into the Ravel Xcode project (e.g. Ravel/Ravel.entitlements),
+    then set the "Code Signing Entitlements" build setting to its relative path.
+
+    If Ravel already has an .entitlements file, merge only the
+    com.apple.security.application-groups key — do not replace the whole file.
+
+    The App Group identifier must match exactly what is registered in
+    the Apple Developer portal under Certificates, Identifiers & Profiles.
+-->
+<plist version="1.0">
+<dict>
+    <key>com.apple.security.application-groups</key>
+    <array>
+        <string>group.com.lightweave.link</string>
+    </array>
+</dict>
+</plist>
