@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!--
+        Maps Context.getFilesDir()/shared_firebase/ to the URI path segment "shared_firebase".
+        Full URI pattern for consumers (e.g. LightWeave Ravel):
+          content://com.lightweave.link.fileprovider/shared_firebase/<filename>
+        Example:
+          content://com.lightweave.link.fileprovider/shared_firebase/ravel/google-services.json
+    -->
+    <files-path
+        name="shared_firebase"
+        path="shared_firebase/" />
+</paths>

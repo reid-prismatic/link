@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
-        android:maxSdkVersion="29" />
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
-        android:maxSdkVersion="32" />
+    <!-- No storage permissions needed: files live in internal storage and
+         are shared via FileProvider URIs, not direct file paths. -->
 
     <application
         android:allowBackup="true"
@@ -13,15 +11,34 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
         <activity
             android:exported="true"
             android:name=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!--
+            Exposes shared_firebase/ files to other LightWeave apps.
+            Consumers call:
+              FileProvider.getUriForFile(ctx, "com.lightweave.link.fileprovider", file)
+            or construct the URI directly:
+              content://com.lightweave.link.fileprovider/shared_firebase/<filename>
+            and open it with ContentResolver.openInputStream().
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.lightweave.link.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_provider_paths" />
+        </provider>
+
     </application>
 
 </manifest>
